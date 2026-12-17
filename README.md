@@ -1,74 +1,80 @@
 <div align="center">
-  <img src="https://portfolio.braydev.xyz/logo.png" alt="BrayDev Logo" width="150px">
+  <img src="img/logo.svg" alt="Logo de BrayDev" width="110" />
+
+  <h1>BrayDev</h1>
+
+  <p>
+    <b>Full Stack Developer · Montería, Colombia</b><br />
+    <i>"Si el código se detiene, mi investigación continúa."</i>
+  </p>
 </div>
 
-<h1 align="center">¡Hola, soy BrayDev! 👋</h1>
+## Sobre mí
 
-<p align="center">
-  <b>Full Stack Developer & Technical Educator</b><br>
-  <i>"Si el código se detiene, mi investigación continúa."</i>
-</p>
+Estudio en la **Universidad de Córdoba** y llevo entre 3 y 4 años construyendo sobre el ecosistema JavaScript y TypeScript. Me muevo con soltura en Linux, WSL, SSH y Docker, y me gusta explicar una arquitectura compleja de forma sencilla.
+
+## Stack
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=code-braydev&label=Vistas&color=0e75b6&style=flat-square" alt="code-braydev views" />
+
+**Lenguajes**
+
+<img src="https://skillicons.dev/icons?i=js,ts" alt="JavaScript, TypeScript" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,svelte,astro,tailwind" alt="React, Next.js, Vue, Nuxt, Svelte, Astro, Tailwind CSS" />
+
+**Backend y datos**
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,supabase" alt="Node.js, NestJS, Express, Supabase" />
+
+**Infraestructura**
+
+<img src="https://skillicons.dev/icons?i=linux,docker,aws,vercel,cloudflare,git" alt="Linux, Docker, AWS, Vercel, Cloudflare, Git" />
+
 </div>
 
----
+## También me muevo en
 
-### ⚡ Sobre mí
+- **PHP y Laravel:** me defiendo leyendo y trabajando con ellos, aunque empecé yendo por el camino full JavaScript.
+- **Desarrollo asistido por IA:** uso Claude Code para planificar, revisar y automatizar mi flujo de trabajo.
 
-Soy estudiante de la **Universidad de Córdoba** (Montería, Colombia), fusionando el desarrollo de software con la docencia técnica. Mi enfoque no es solo escribir código que funcione, sino diseñar arquitecturas escalables que la gente pueda entender.
+## Proyectos
 
-Mi formación técnica se forjó bajo fuego. Aprendí a optimizar recursos dominando la terminal **Linux** de forma nativa, lo que me permite hoy moverme con fluidez en entornos híbridos con **WSL**, gestionar servidores remotos vía **SSH** y orquestar servicios en **Docker** o **AWS** sin depender de cajas negras.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://venus.braydev.xyz">Venus</a></h3>
+      <p>Cliente HTTP moderno y sin dependencias para domar patrones complejos de <code>fetch</code>.</p>
+      <p><sub>TypeScript · <a href="https://github.com/code-braydev/Venus">Repositorio</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://venusrss.braydev.xyz">venus-rss</a></h3>
+      <p>Crea, lee y descubre feeds RSS, Atom y JSON.</p>
+      <p><sub>TypeScript · <a href="https://www.npmjs.com/package/@braydev/venus-rss">npm</a> · <a href="https://github.com/code-braydev/Venus-rss">Repositorio</a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://news.braydev.xyz">IndeXario</a></h3>
+      <p>Las noticias de Córdoba, Colombia y el mundo en resúmenes breves.</p>
+      <p><sub>Astro · Cloudflare Workers · IA · <a href="https://github.com/code-braydev/Indexario">Repositorio</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://blog.braydev.xyz">Blog</a></h3>
+      <p>Experiencias, notas técnicas y reflexiones, con editor visual y asistente de IA.</p>
+      <p><sub>Astro · Tailwind CSS · <a href="https://github.com/code-braydev/Blog">Repositorio</a></sub></p>
+    </td>
+  </tr>
+</table>
 
-- 🔭 **Trabajando en:** [**Venus Engine**](https://venus.braydev.xyz) (Orquestador Open Source para automatización RSS).
-- 🧑‍🏫 **Filosofía:** La maestría tecnológica se demuestra cuando eres capaz de explicar una arquitectura compleja de forma sencilla.
+Hay más en [mis repositorios](https://github.com/code-braydev?tab=repositories).
 
----
+## Conectemos
 
-### 🛠️ Stack & Infraestructura
-
-Mi arsenal para construir, orquestar y desplegar software a medida:
-
-| Área                  | Tecnologías                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| :-------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **💻 Lenguajes**      | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)                                                                                                                                                                                                                                                                                                                                                                                                              |
-| **🎨 Frontend & UI**  | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next JS](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vue.js&logoColor=4FC08D) ![Electron](https://img.shields.io/badge/Electron-191970?style=flat-square&logo=Electron&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) |
-| **⚙️ Backend & Data** | ![Nodejs](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)                                                                                                                                                                                                                                        |
-| **🐧 OS & Infra**     | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)                                                                                                                                                                                                                            |
-
----
-
-### 🚀 Proyectos Destacados
-
-#### 📰 [BrayNews Portal](https://new.braydev.xyz)
-
-Portal de noticias dinámico con SSR y optimización SEO. Arquitectura automatizada que pone a prueba el rendimiento en Node 24.
-
-- **Stack:** Astro + Tailwind CSS + Vercel
-
-#### 📡 [Venus Engine](https://venus.braydev.xyz)
-
-Orquestador Open Source para automatización RSS y procesamiento de datos. El motor detrás de la curación de contenido dinámico.
-
-- **Stack:** TypeScript + Node.js
-
-#### 🧪 [Laboratorio de Código](https://github.com/code-braydev?tab=repositories)
-
-Explora mis repositorios para ver mis proyectos de fundamentos: arquitectura Monorepo (TaskApp), simuladores E-Commerce (Nuxt), manejo del DOM (Vanilla JS) y más.
-
----
-
-### 📫 Conectemos
-
-<p align="left">
-  <a href="https://portfolio.braydev.xyz/" target="_blank">
-    <img src="https://img.shields.io/badge/Portafolio-braydev.xyz-blue?style=flat-square&logo=google-chrome" alt="Website" />
-  </a>
-  <a href="https://www.linkedin.com/in/braydev/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Conecta_conmigo-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="https://ko-fi.com/braydev" target="_blank">
-    <img src="https://img.shields.io/badge/Ko--fi-Apoya_mi_investigación-FF5E5B?style=flat-square&logo=ko-fi" alt="Ko-fi" />
-  </a>
+<p>
+  <a href="https://me.braydev.xyz/"><img src="https://img.shields.io/badge/Portafolio-me.braydev.xyz-007ac0?style=flat-square&logo=googlechrome&logoColor=white" alt="Portafolio" /></a>
+  <a href="https://www.linkedin.com/in/braydev/"><img src="https://img.shields.io/badge/LinkedIn-Conecta_conmigo-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="https://ko-fi.com/braydev"><img src="https://img.shields.io/badge/Ko--fi-Apoya_mi_investigación-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
 </p>
